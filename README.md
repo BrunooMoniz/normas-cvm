@@ -33,13 +33,13 @@ os atos da CVM.
 | [Deliberações CVM](deliberacoes/) | 908 | 908 | 482 | 426 | 1978 a 2026 |
 | [Instruções CVM](instrucoes/) | 627 | 627 | 8 | 619 | 1978 a 2020 |
 | [Ofícios-Circulares](oficios-circulares/) | 605 | 605 | 605 | 0 | 1996 a 2026 |
-| [Resoluções CVM](resolucoes/) | 252 | 252 | 234 | 18 | 2020 a 2026 |
+| [Resoluções CVM](resolucoes/) | 253 | 253 | 235 | 18 | 2020 a 2026 |
 | [Notas Explicativas](notas-explicativas/) | 77 | 77 | 6 | 71 | 1977 a 2022 |
 | [Portarias CVM](portarias/) | 65 | 65 | 53 | 12 | 2001 a 2026 |
 | [Pareceres de Orientação](pareceres-de-orientacao/) | 41 | 41 | 41 | 0 | 1978 a 2023 |
 | [Decisões Conjuntas](decisoes-conjuntas/) | 34 | 34 | 18 | 16 | 1990 a 2024 |
 | [Portarias Conjuntas](portarias-conjuntas/) | 2 | 2 | 2 | 0 | 2018 a 2018 |
-| **Total** | **2.611** | **2.611** | **1.449** | **1.162** |  |
+| **Total** | **2.612** | **2.612** | **1.450** | **1.162** |  |
 
 Vigentes são as que o portal não marca como revogadas nem canceladas.
 
@@ -67,7 +67,7 @@ Vigentes são as que o portal não marca como revogadas nem canceladas.
 | Auditor Independente | 10 |
 | Taxas/Débitos/Restituições | 9 |
 
-_Números de 02/12/2026, gerados por `scripts/readme.py`._
+_Números de 03/12/2026, gerados por `scripts/readme.py`._
 <!-- acervo:fim -->
 
 O que ficou de fora e por quê está em [COBERTURA.md](COBERTURA.md) e, linha por linha, em
