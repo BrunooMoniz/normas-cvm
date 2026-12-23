@@ -2640,6 +2640,7 @@
 {"de":"cvm:resolucao:245","para":"cvm:resolucao:50","relacao":"altera","desde":null,"fonte":"notas"}
 {"de":"cvm:resolucao:246","para":"cvm:resolucao:24","relacao":"altera","desde":null,"fonte":"notas"}
 {"de":"cvm:resolucao:248","para":"cvm:resolucao:67","relacao":"altera","desde":null,"fonte":"notas"}
+{"de":"cvm:resolucao:250","para":"cvm:resolucao:19","relacao":"altera","desde":null,"fonte":"notas"}
 {"de":"cvm:resolucao:27","para":"cvm:deliberacao:860","relacao":"revoga","desde":null,"fonte":"notas+revogada_por"}
 {"de":"cvm:resolucao:29","para":"cvm:instrucao:626","relacao":"revoga","desde":null,"fonte":"notas+revogada_por"}
 {"de":"cvm:resolucao:3","para":"cvm:instrucao:332","relacao":"altera","desde":null,"fonte":"notas"}

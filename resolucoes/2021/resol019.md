@@ -8,16 +8,16 @@ ementa: "Dispõe sobre a atividade de consultoria de valores mobiliários e revo
 revogada: false
 versao_texto: "texto consolidado"
 publicacao: "Publicada no DOU de 26.02.2021; Retificada no DOU de 02.03.2021 e de 01.04.2021"
-notas: "ALTERADA pela Resolução 179/23 ."
+notas: "ALTERADA pela Resolução 179/23 e 250/26 ."
 temas: ["Consultores de Valores Mobiliarios"]
 fonte: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol019.html"
-arquivo: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol019consolid.docx"
-sha256_arquivo: 79b4cbb789c8e53850114e01bdca1b45964e7cdf40ee258a0a79458994944aeb
-baixado_em: 2026-11-10
+arquivo: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol019consolid_Atualizada250.docx"
+sha256_arquivo: 531bcf5c1fa84f0d0e6fe838fe6075e1684991a579374b7dbe0bc8a076822f42
+baixado_em: 2026-12-23
 ---
 # Resolução CVM 19
 
-Resolução CVM nº 19, de 25 de FEVEREIRO de 2021 COM AS ALTERAÇÕES INTRODUZIDAS PELA RESOLUÇão CVM Nº 179/23.
+Resolução CVM nº 19, de 25 de FEVEREIRO de 2021 COM AS ALTERAÇÕES INTRODUZIDAS PELAs RESOLUÇões CVM Nº 179/23 e 250/26.
 
 Dispõe sobre a atividade de consultoria de valores mobiliários e revoga a Instrução CVM nº 592, de 17 de novembro de 2017, a Instrução CVM nº 619, de 6 de fevereiro de 2020 e a Deliberação CVM nº 783, de 17 de novembro de 2017.
 
@@ -449,15 +449,41 @@ Art. 1º São considerados exames reconhecidos pela CVM para fins do disposto no
 
 I – módulo CGA do programa de Certificação de Gestores da ANBIMA organizado pela Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais;
 
-II – certificação de especialista em investimentos ANBIMA – CEA organizado pela Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais;
+~~II – certificação de especialista em investimentos ANBIMA – CEA organizado pela Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais;~~
 
-III – certificação nacional do profissional de investimento da APIMEC – CNPI, organizado pela Associação dos Analistas e Profissionais de Investimento do Mercado de Capitais;
+II – REVOGADO
+
+* ***Inciso II revogado pela Resolução CVM nº 250, de 5 de novembro de 2026.***
+
+~~III – certificação nacional do profissional de investimento da APIMEC – CNPI, organizado pela Associação dos Analistas e Profissionais de Investimento do Mercado de Capitais;~~
+
+III – REVOGADO
+
+* ***Inciso III revogado pela Resolução CVM nº 250, de 5 de novembro de 2026.***
 
 IV – **level** III do programa de certificação **chartered financial analyst** – CFA organizado pelo CFA **Institute**;
 
-V – **exam** 1 e **exam** 2 do **final level** do programa de certificação internacional para profissionais de investimentos organizado por quaisquer dos membros da ACIIA - **Association of Certified International Investment Analysts**; e
+~~V –~~ **~~exam~~** ~~1 e~~ **~~exam~~** ~~2 do~~ **~~final level~~** ~~do programa de certificação internacional para profissionais de investimentos organizado por quaisquer dos membros da ACIIA -~~ **~~Association of Certified International Investment Analysts~~**~~; e~~
 
-VI – **certified financial planner** – CFP organizado pela Planejar – Associação Brasileira de Planejadores Financeiros.
+V – *exam* 1 e *exam* 2 do final level do programa de certificação internacional para profissionais de investimentos organizado por quaisquer dos membros da ACIIA - *Association of Certified International Investment Analysts;*
+
+* ***Inciso V com redação dada pela Resolução CVM nº 250, de 5 de novembro de 2026.***
+
+~~VI –~~ **~~certified financial planner~~** ~~– CFP organizado pela Planejar – Associação Brasileira de Planejadores Financeiros.~~
+
+VI – *certified financial planner* – CFP organizado pela Planejar – Associação Brasileira de Planejadores Financeiros;
+
+* ***Inciso VI com redação dada pela Resolução CVM nº 250, de 5 de novembro de 2026.***
+
+VII – certificação profissional ANBIMA – C-Pro R, organizado pela Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais;
+
+VIII – certificação profissional ANBIMA – C-Pro I, organizado pela Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais;
+
+IX – certificação nacional do consultor de investimento da APIMEC – CNCI, organizado pela Associação dos Analistas e Profissionais de Investimento do Mercado de Capitais; e
+
+X – *certificação european financial planner* – EFP, organizado pela EFPA Espanha – *European Financial Planning Association Espanha.*
+
+* ***Incisos VII, VIII, IX e X incluídos pela Resolução CVM nº 250, de 5 de novembro de 2026.***
 
 ANEXO B à Resolução CVM nº 19, de 25 de FEVEREIRO de 2021
 
