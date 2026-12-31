@@ -30,7 +30,7 @@ os atos da CVM.
 
 | Série | No índice oficial | Publicadas | Vigentes | Revogadas | Período |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [Deliberações CVM](deliberacoes/) | 910 | 910 | 484 | 426 | 1978 a 2026 |
+| [Deliberações CVM](deliberacoes/) | 911 | 911 | 485 | 426 | 1978 a 2026 |
 | [Instruções CVM](instrucoes/) | 627 | 627 | 8 | 619 | 1978 a 2020 |
 | [Ofícios-Circulares](oficios-circulares/) | 605 | 605 | 605 | 0 | 1996 a 2026 |
 | [Resoluções CVM](resolucoes/) | 254 | 254 | 236 | 18 | 2020 a 2026 |
@@ -39,7 +39,7 @@ os atos da CVM.
 | [Pareceres de Orientação](pareceres-de-orientacao/) | 41 | 41 | 41 | 0 | 1978 a 2023 |
 | [Decisões Conjuntas](decisoes-conjuntas/) | 34 | 34 | 18 | 16 | 1990 a 2024 |
 | [Portarias Conjuntas](portarias-conjuntas/) | 2 | 2 | 2 | 0 | 2018 a 2018 |
-| **Total** | **2.615** | **2.615** | **1.453** | **1.162** |  |
+| **Total** | **2.616** | **2.616** | **1.454** | **1.162** |  |
 
 Vigentes são as que o portal não marca como revogadas nem canceladas.
 
@@ -65,7 +65,7 @@ Vigentes são as que o portal não marca como revogadas nem canceladas.
 | Sandbox Regulatório | 11 |
 | Fundos de Investimento Imobiliários | 11 |
 | Auditor Independente | 10 |
-| Taxas/Débitos/Restituições | 9 |
+| Ritos Processuais | 9 |
 
 _Números de 31/12/2026, gerados por `scripts/readme.py`._
 <!-- acervo:fim -->
